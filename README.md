@@ -55,3 +55,7 @@ Adequate Infosoft maintains this distribution and owns its original branding, re
 - Documentation: CC BY 4.0.
 - Bundled third-party libraries: their respective included licenses.
 
+Complete case study:
+https://www.adequateinfosoft.com/case-studies/solar-powered-cold-room-iot-monitoring-system
+
+For any support: https://www.iotappdevelopment.com/
